@@ -30,6 +30,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <unistd.h>
 #include <fcntl.h>
 
 #include "config.h"
@@ -254,7 +255,7 @@ int Height;
   printf("SUBS: reading %s\n", filename);
 #endif
 
-  if(!(Infile=open(Filename,O_RDONLY|O_BINARY))<0)
+  if((Infile=open(Filename,O_RDONLY|O_BINARY))<0)
   {
     printf("ERROR: unable to open reference filename (%s)\n", Filename);
 	return(-1);

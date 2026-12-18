@@ -1,0 +1,3 @@
+*.o
+src/mpeg2dec/mpeg2decode
+src/mpeg2enc/mpeg2encode
