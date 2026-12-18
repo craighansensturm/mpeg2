@@ -40,6 +40,8 @@ static void border_extend _ANSI_ARGS_((unsigned char *frame, int w1, int h1,
   int w2, int h2));
 static void conv444to422 _ANSI_ARGS_((unsigned char *src, unsigned char *dst));
 static void conv422to420 _ANSI_ARGS_((unsigned char *src, unsigned char *dst));
+char pbm_getc _ANSI_ARGS_((FILE *file));
+int pbm_getint _ANSI_ARGS_((FILE *file));
 
 void readframe(fname,frame)
 char *fname;
